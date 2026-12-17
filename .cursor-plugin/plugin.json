@@ -1,0 +1,20 @@
+{
+  "name": "chartd",
+  "displayName": "Chartd",
+  "version": "0.4.1",
+  "description": "Find and compare public events, draft event listings and prepare ticket changes for review in Chartd.",
+  "author": {
+    "name": "Chartd"
+  },
+  "homepage": "https://chartdapp.com",
+  "keywords": [
+    "events",
+    "tickets",
+    "venues",
+    "event-planning"
+  ],
+  "license": "UNLICENSED",
+  "logo": "./assets/icon.png",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json"
+}
