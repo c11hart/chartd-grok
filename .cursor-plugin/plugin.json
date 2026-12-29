@@ -1,12 +1,13 @@
 {
   "name": "chartd",
   "displayName": "Chartd",
-  "version": "0.4.1",
-  "description": "Find and compare public events, draft event listings and prepare ticket changes for review in Chartd.",
+  "version": "0.7.0",
+  "description": "Find public events, check saved events, RSVPs and ticket counts, review host sales and attendance, and prepare event and ticket changes.",
   "author": {
     "name": "Chartd"
   },
   "homepage": "https://chartdapp.com",
+  "repository": "https://github.com/c11hart/chartd-grok",
   "keywords": [
     "events",
     "tickets",
@@ -14,6 +15,7 @@
     "event-planning"
   ],
   "license": "UNLICENSED",
+  "publisher": "Chartd",
   "logo": "./assets/icon.png",
   "skills": "./skills/",
   "mcpServers": "./mcp.json"

@@ -1,38 +1,33 @@
 # Chartd for Grok Bot
 
-Find upcoming public events, compare venues and dates, or plan a listing with your team. Chartd serves the United States and Canada. Ticket prices on Chartd are in US dollars. Hosts review and approve changes on Chartd.
+Find public events in the US and Canada, compare dates and venues, and plan an event of your own. Version 0.7.0 adds an optional Chartd connection for personal lists and host reports.
 
-## Getting started
+## Get started
 
-Check that the Chartd connector is active in Grok Bot. Public discovery works without a Chartd login. For an independent connector test, use the remote MCP address `https://mcp.chartdapp.com/mcp`. Adding only the address gives you public event tools. The full package adds the attendee and host skills.
+In Grok Bot, open **Connect apps**, search for **Chartd** and choose **Connect**.
 
-## Questions to try
+The attendee and host skills use one remote connector. If you're using the plugin, you already have its server configuration. For manual setup, the remote HTTPS MCP address is `https://mcp.chartdapp.com/mcp/grok-accounts`. A manual connector provides the six tools without the two bundled skills.
 
-- “Find upcoming music events in Toronto or Hamilton this weekend.”
-- “Show two public events as cards and compare their venues and times.”
-- “Find another event within 10 km of the first one.”
-- “Draft a listing for Maple Night Market at Cedar Hall. The date is undecided.”
+Start with “Show me two upcoming events in Toronto or Hamilton as cards.” Browsing public events needs no Chartd account. When cards are unavailable, ask for local times and event links. For a nearby search, choose a city or a public event as the starting point. Distances from an event are straight-line estimates.
 
-Choose a city or venue if the agent needs a location. If you see no results, try a different date range or a nearby city. Event cards depend on the client. Ask for event names, local times and Chartd links when cards aren't available.
+## Connect your account
 
-## Attend an event
+In a private chat, try “Which events do I have tickets for?” Follow the connector's sign-in prompt, check the account on Chartd and review the requested permissions. Enter credentials and sign-in codes only on Chartd. If the client shows a disconnected app, open its connection settings and sign in before retrying.
 
-Open the event link on Chartd for current admission information. Use the save, RSVP or ticket controls when available. Some events use an external ticket provider. Check the provider and final price before continuing. The assistant cannot purchase tickets or confirm attendance for you.
+- **Personal lists** include saved public events, RSVPs, ticket counts and events you host. Results can omit older activity, private events and purchases outside the connected account. A ticket count cannot be used for admission.
+- **Host reporting** requires separate permission and an eligible primary host. Try “List my hosted events so I can choose one to check sales and attendance.” Reports show aggregate figures for one public event at a time. A sales total does not establish a payout.
+- **Disconnect** by asking “Disconnect this Chartd session.” This revokes the current grant and leaves your saved events, RSVPs and tickets intact. You can also [manage access on Chartd](https://chartdapp.com/connect/grok). Review which connections will be affected before you confirm.
 
-## Host an event
+Open an event on Chartd to save it, RSVP or check current admission options. Some events use an external ticket provider. Complete any purchase with the provider.
 
-For a new listing, review the draft and paste the JSON into **Import a Chartd draft** on [Create an event](https://chartdapp.com/host?new). Complete the details and decide when to post.
+## Plan a listing or ticket change
 
-To check inventory, open [My events](https://chartdapp.com/host), select your event, open **Manage tickets** and copy a fresh ticket snapshot. Share only the export you intend the agent to process. Ask how many tickets remain or request a specific change to an eligible tier. For example, “Prepare a proposal to set VIP to US$25 and leave the quantities unchanged.”
+Ask “Draft a listing for Maple Night Market at Cedar Hall, date undecided.” Paste the draft into **Import a Chartd draft** on [Create an event](https://chartdapp.com/host?new). Check the location, times and admission before you post.
 
-Confirm the currency and price before importing the proposal into **Manage tickets**. Review and stage it, then choose **Save** or **Discard changes** yourself. If the revision changed, copy a fresh snapshot. Prices in other currencies stay in the written plan.
+For existing tickets, open [My events](https://chartdapp.com/host), select the event and copy a fresh snapshot from **Manage tickets**. Share only the export you want the assistant to process. Ask it to prepare a proposal, such as “Set VIP to USD 25 and leave quantities unchanged.” Review the proposal in **Manage tickets** and decide whether to save. If the revision changed, copy a fresh snapshot. Chartd prices are in US dollars. Requests in other currencies stay in the written plan.
 
 ## Privacy and support
 
-The connector sends public search filters and selected public event identifiers to Chartd. If you ask for nearby events and your client supplies a coarse city hint, Chartd can use it. A city or public venue is enough for a location search.
+Chartd receives your public search filters and selected event IDs. A nearby search may use a coarse city hint from your client. When you connect, the assistant can retrieve the lists and reports you authorize. Keep personal records in a private conversation. Avoid sharing passwords, admission codes, payment details, private addresses or attendee records.
 
-Host planning uses the information you choose to share in the chat. The assistant should keep those details out of public searches. Avoid sharing credentials, attendee records, payment information or private addresses. Your AI provider processes your chat under its own terms.
-
-If discovery fails, check that the connector is enabled, then try a single public event search. For support, [contact Chartd](https://chartdapp.com/contact) and describe the error without including a private export.
-
-[Chartd](https://chartdapp.com) · [Privacy policy](https://chartdapp.com/info#privacy) · [Terms of service](https://chartdapp.com/info#terms)
+[Chartd](https://chartdapp.com) · [Support](https://chartdapp.com/contact) · [Privacy policy](https://chartdapp.com/info#privacy) · [Terms of service](https://chartdapp.com/info#terms)

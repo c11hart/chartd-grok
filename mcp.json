@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "chartd": {
-      "url": "https://mcp.chartdapp.com/mcp"
+      "url": "https://mcp.chartdapp.com/mcp/grok-accounts"
     }
   }
 }
